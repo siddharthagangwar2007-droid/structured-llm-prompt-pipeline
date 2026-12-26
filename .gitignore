@@ -1,0 +1,6 @@
+.env
+.venv/
+__pycache__/
+*.pyc
+resume.pdf
+extracted_resume.json
